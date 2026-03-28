@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F0F4F8">
+
+    <!-- TÍTULO -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registro de Personas"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:gravity="center"
+        android:paddingBottom="16dp"/>
+
+    <!-- CAMPO NOMBRE -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nombre:"
+        android:textColor="#000000"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese el nombre"
+        android:inputType="textPersonName"
+        android:background="@drawable/edit_text_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        android:textColor="#000000"
+        android:textColorHint="#888888"/>
+
+    <!-- CAMPO EDAD -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edad:"
+        android:textColor="#000000"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etEdad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese la edad"
+        android:inputType="number"
+        android:background="@drawable/edit_text_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        android:textColor="#000000"
+        android:textColorHint="#AAAAAA"/>
+
+    <!-- CAMPO DEPARTAMENTO -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Departamento:"
+        android:textColor="#000000"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/etDepartamento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese el departamento"
+        android:inputType="text"
+        android:background="@drawable/edit_text_bg"
+        android:padding="10dp"
+        android:layout_marginBottom="12dp"
+        android:textColor="#000000"
+        android:textColorHint="#AAAAAA"/>
+
+    <!-- BOTÓN AGREGAR -->
+    <Button
+        android:id="@+id/btnAgregar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="➕ Agregar"
+        android:backgroundTint="#1A237E"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- DETALLE AL PULSAR NOMBRE -->
+    <TextView
+        android:id="@+id/tvDetalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Toca un nombre para ver los detalles"
+        android:textColor="#000000"
+        android:textStyle="italic"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- LISTA DE NOMBRES -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lista de personas:"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+
+    <ListView
+        android:id="@+id/listViewNombres"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#000000"
+        android:dividerHeight="1dp"
+        android:padding="8dp"
+        android:textColor="#000000"/>
+
+</LinearLayout>
